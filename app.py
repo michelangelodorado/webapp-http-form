@@ -27,6 +27,7 @@ LOGIN_PAGE = """
 <body>
     <div class="login-box">
         <h2>Login</h2>
+        <p style="text-align:center;color:#666;margin-top:0;font-size:14px;">Form-Based Authentication</p>
         {% if error %}<div class="error">{{ error }}</div>{% endif %}
         <form method="POST" action="/login">
             <input type="text" name="username" placeholder="Username" required autofocus>
